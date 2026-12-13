@@ -6,3 +6,4 @@ Claude skill'leri, eklentileri ve kurulum rehberleri.
 
 - `rehberler/` — kurulum ve kullanım rehberleri.
   - `claude-10-yama-kurulum.md` — Claude'un 10 kör noktası için 10 ücretsiz yama (Unslop, UI/UX Pro Max, Diagram Design, Humanizer, Last 30 Days, Scrapling, book-to-skill, Ponytail, Caveman, Superpowers).
+  - `chrome-devtools-mcp-kurulum.md` — Claude'a gerçek bir Chrome vermek için Chrome DevTools MCP kurulumu (Claude Code, Cursor, VS Code, Codex, Gemini CLI).
