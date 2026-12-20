@@ -8,6 +8,8 @@ Claude skill'leri, eklentileri ve kurulum rehberleri.
   - `claude-10-yama-kurulum.md` — Claude'un 10 kör noktası için 10 ücretsiz yama (Unslop, UI/UX Pro Max, Diagram Design, Humanizer, Last 30 Days, Scrapling, book-to-skill, Ponytail, Caveman, Superpowers).
   - `chrome-devtools-mcp-kurulum.md` — Claude'a gerçek bir Chrome vermek için Chrome DevTools MCP kurulumu (Claude Code, Cursor, VS Code, Codex, Gemini CLI).
 
+- `rehberler/reels-video-uretim-yontemi.md` — Reels video üretim yöntemi (ses, zamanlama, kukla karakter, kartlar, müzik karışımı). Betikler ve karakter dosyaları `reels-motoru/` içinde.
+
 ## Eklentiler
 
 - `eklentiler/rtk-kurulum.md` — RTK (Rust Token Killer), komut çıktısı token tasarrufu.
